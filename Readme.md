@@ -16,15 +16,14 @@ audio_video_compression/
 │   ├── entropy.py                 ← Person 3
 │   └── utils_audio.py             ← Person 2
 │
-├── video_compression/
+├── video_compression/ mahmoud_mustafa
 │   ├── __init__.py
-│   ├── video_codec.py             ← Person 4
-│   ├── yuv_converter.py           ← Person 5
-│   ├── intra_frame.py             ← Person 5
-│   ├── inter_frame.py             ← Person 6
-│   ├── entropy_video.py           ← Person 6
-│   ├── bitstream.py               ← Person 6
-│   └── utils_video.py             ← Person 5
+│   ├── video_codec.py             ← Person 4 and mahmoud_mustafa
+│   ├── yuv_converter.py           ← Person 5 and mahmoud_mustafa
+│   ├── intra_frame.py             ← Person 5 and mahmoud_mustafa
+│   ├── inter_frame.py             ← Person 6 and mahmoud_mustafa
+│   ├── entropy_video.py           ← Person 6 and mahmoud_mustafa
+│   └── bitstream.py               ← Person 6 and mahmoud_mustafa
 │
 └── common/
     ├── __init__.py                ← AI
@@ -56,7 +55,12 @@ Decompression (inverse quantization + inverse transform)
 حساب SNR بين الإشارة الأصلية والمضغوطة
 
 
+`team video`
+```bash 
 
+mahmoud mustafa
+
+```
 # فريق Video (3 أشخاص)
 
 ## Person D – Video Input + YUV + Frame Types
