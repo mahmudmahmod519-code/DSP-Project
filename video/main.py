@@ -7,7 +7,7 @@ from P_frame_compression import compress_pframe
 
 
 # io video
-c=cv2.VideoCapture('/content/shadow-boxing.mp4')
+c=cv2.VideoCapture('/content/shadow-boxing.mp4')#replace it with your path
 if not c.isOpened():
     exit()
 
